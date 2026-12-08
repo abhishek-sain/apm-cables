@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-apm-red: #dc2626;
+  --color-apm-red-dark: #b91c1c;
+  --color-apm-red-darker: #7f1d1d;
+  --color-apm-red-light: #fef2f2;
+  --color-apm-ink: #1f2937;
+  --color-apm-gold: #f59e0b;
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2937;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.tagline-gradient {
+  background: linear-gradient(90deg, var(--color-apm-red), #ef4444);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.price-table th {
+  background: var(--color-apm-red);
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem;
+}
+
+.price-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.price-table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.content-placeholder {
+  border: 2px dashed #d1d5db;
+  background: repeating-linear-gradient(45deg, #f9fafb, #f9fafb 10px, #f3f4f6 10px, #f3f4f6 20px);
+  border-radius: 0.75rem;
+  color: #4b5563;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--color-apm-red);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-apm-gold);
+  outline-offset: 2px;
+}

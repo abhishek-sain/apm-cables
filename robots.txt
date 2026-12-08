@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://abhishek-sain.github.io/apm-cables/sitemap.xml
